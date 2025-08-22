@@ -1,0 +1,4 @@
+1755840763s 1 https://dandiarchive.s3.amazonaws.com/zarr/d097af6b-8fd8-4d83-b649-fc6518e95d25/acquisition/ElectricalSeries/starting_time/.zarray?versionId=xxFEg_sIQ1jIfDhpxMa3.dH7pZr3Md8U
+1755840763s 1 https://api.dandiarchive.org/api/zarr/d097af6b-8fd8-4d83-b649-fc6518e95d25/files?prefix=acquisition%2FElectricalSeries%2Fstarting_time%2F.zarray&download=true
+1755840958s 1 https://dandiarchive.s3.amazonaws.com/zarr/d097af6b-8fd8-4d83-b649-fc6518e95d25/processing/ecephys/LFP/LFP/starting_time/.zarray?versionId=AIvAJrQh5L_.o4gQ4H4w6P0D2_8rAqcd
+1755840958s 1 https://api.dandiarchive.org/api/zarr/d097af6b-8fd8-4d83-b649-fc6518e95d25/files?prefix=processing%2Fecephys%2FLFP%2FLFP%2Fstarting_time%2F.zarray&download=true
